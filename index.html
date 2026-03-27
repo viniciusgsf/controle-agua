@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Controle de Água</title>
+</head>
+<body>
+    <div class="header">
+       <div class="header2">
+            <h1>Controle de consumo</h1>
+            <button id="menuBtn" onclick="toggleHistorico()">☰</button>
+        </div>
+
+        <div id="historicoContainer" style="display: none;">
+        <h3>Histórico</h3>
+        <ul id="lista"></ul>
+        </div>
+    </div>
+    <label for="">Consumo Mensal</label><br>
+    <input type="text" id="consumo">      <br>
+
+    <label for="">Número de pessoas</label>    <br>
+    <input type="text" id="pessoas"> <br>
+
+    <button id="button" onclick="calc()">Calcular</button>
+
+    <div class="result">
+        <h2 id="resultado"></h2>
+    </div>
+
+    <script src="script.js"></script>
+    
+
+</body>
+</html>
